@@ -57,16 +57,11 @@ Contributing to the development of business applications, SaaS platforms, financ
 
 ### 🚀 Featured Work
 
-**1. Royal Pharmacy & Hospital Management**
+**Royal Pharmacy & Hospital Management System**
 - Independent, ongoing software project.
-- Offline-first pharmacy and hospital management application.
-- Built with Electron, React, TypeScript, and SQLite.
-- Includes inventory, purchasing, billing, expenses, and reporting.
-
-**2. Laboratory Management System**
-- Offline-first laboratory management application.
-- Uses SQLite for local data storage.
-- Designed around laboratory workflows and centralized data synchronization.
+- Offline-first desktop application built with Electron, React, TypeScript, and SQLite.
+- Includes pharmacy inventory, purchasing, sales and billing, hospital expenses, laboratory management, and reporting.
+- Designed for future centralized data synchronization across workstations.
 
 ### 💡 Areas of Interest
 
