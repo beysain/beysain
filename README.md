@@ -23,6 +23,37 @@ My experience includes financial software, healthcare management systems, multi-
 **Desktop & Tools**
 - Electron, Git, GitHub, Vercel
 
+## 💼 Professional Experience & Selected Projects
+
+### Senior Software Engineer — Tensai Devs
+*July 2023 – Present*
+
+Contributing to the development of business applications, SaaS platforms, financial systems, and AI-powered products.
+
+### Selected Projects
+
+**1. DawaOne — Subscription-Based Pharmacy Software**
+- Pharmacy management platform with subscription-based access.
+- Designed to support pharmacy operations and business workflows.
+
+**2. Tensai Commerce — E-commerce Platform**
+- E-commerce platform for online business operations.
+- Focused on product, order, and commerce workflows.
+
+**3. Palvoro AI — Multi-Model AI Application**
+- Multi-provider AI integration and conversational interface.
+- Streaming responses, contextual memory, and document analysis.
+- AI-powered features using Next.js, TypeScript, Supabase, and AI APIs.
+
+**4. ISC — Banking & Financial Management System**
+- Banking and financial management workflows.
+- Transaction processing, ledgers, accounting, and customer account management.
+- Reporting, audit features, and document generation.
+
+**5. Construction Management System**
+- Software for managing construction-related operations and expenses.
+- Financial tracking and project management workflows.
+
 ### 🚀 Featured Work
 
 **Royal Pharmacy & Hospital Management**
