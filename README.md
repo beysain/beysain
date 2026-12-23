@@ -54,25 +54,19 @@ Contributing to the development of business applications, SaaS platforms, financ
 - Software for managing construction-related operations and expenses.
 - Financial tracking and project management workflows.
 
+
 ### 🚀 Featured Work
 
-**Royal Pharmacy & Hospital Management**
-- Personal ongoing software project.
-- Offline-capable pharmacy and hospital management application.
-- Built with React and Electron.
+**1. Royal Pharmacy & Hospital Management**
+- Independent, ongoing software project.
+- Offline-first pharmacy and hospital management application.
+- Built with Electron, React, TypeScript, and SQLite.
+- Includes inventory, purchasing, billing, expenses, and reporting.
 
-**Laboratory Management System**
-- Offline-first laboratory application.
-- SQLite local storage and synchronization with a central system.
-
-**Palvoro AI**
-- Multi-model AI application.
-- Next.js, TypeScript, Supabase, and LLM integrations.
-- AI conversations, streaming, and context management.
-
-**Banking & Financial Software**
-- Professional experience with financial management workflows.
-- Account opening, transactions, withdrawals, accounting, and ledgers.
+**2. Laboratory Management System**
+- Offline-first laboratory management application.
+- Uses SQLite for local data storage.
+- Designed around laboratory workflows and centralized data synchronization.
 
 ### 💡 Areas of Interest
 
