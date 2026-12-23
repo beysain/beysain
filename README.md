@@ -1,15 +1,62 @@
-# 💫 About Me:
-I'm a Full-Stack Developer with hands-on experience building web applications, management systems, and AI-powered solutions. I have worked with React, Next.js, Node.js, TypeScript, PostgreSQL, Supabase, and SQLite.<br><br>My project experience includes pharmacy and hospital management systems, an offline-capable laboratory management platform with database synchronization, and AI-powered applications using LLM APIs.<br><br>I enjoy solving practical problems, learning new technologies, and turning ideas into reliable software. I'm particularly interested in full-stack development and AI integration, and I'm always looking for opportunities to improve my skills while contributing to real-world projects.
+# Hi, I'm Bilal Shah 👋
 
+### Full-Stack SaaS Developer | Next.js, Node.js | AI Integration
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=beysain&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=beysain&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=beysain&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I build full-stack SaaS applications, business management systems, and AI-powered products.
+
+My experience includes financial software, healthcare management systems, multi-tenant SaaS platforms, and AI applications. I enjoy working across the complete application lifecycle, from database design and backend logic to frontend development, API integrations, and deployment.
+
+### 🛠️ Tech Stack
+
+**Frontend**
+- React, Next.js, TypeScript, JavaScript, Tailwind CSS
+
+**Backend**
+- Node.js, Express.js, REST APIs
+
+**Databases**
+- PostgreSQL, Supabase, SQLite, MongoDB
+
+**AI Integration**
+- OpenAI API, Anthropic, Google AI, DeepSeek, Perplexity, OpenRouter, Mem0
+
+**Desktop & Tools**
+- Electron, Git, GitHub, Vercel
+
+### 🚀 Featured Work
+
+**Royal Pharmacy & Hospital Management**
+- Personal ongoing software project.
+- Offline-capable pharmacy and hospital management application.
+- Built with React and Electron.
+
+**Laboratory Management System**
+- Offline-first laboratory application.
+- SQLite local storage and synchronization with a central system.
+
+**Palvoro AI**
+- Multi-model AI application.
+- Next.js, TypeScript, Supabase, and LLM integrations.
+- AI conversations, streaming, and context management.
+
+**Banking & Financial Software**
+- Professional experience with financial management workflows.
+- Account opening, transactions, withdrawals, accounting, and ledgers.
+
+### 💡 Areas of Interest
+
+- Full-Stack SaaS Development
+- SaaS MVP Development
+- AI and LLM API Integration
+- Business Management Applications
+- Offline-First Software
+- Backend Development and Database Design
+
+### 🌐 Connect With Me
+
+- Portfolio: https://portfolio-woad-zeta-13.vercel.app
+- GitHub: https://github.com/beysain
 
 ---
-[![](https://komarev.com/ghpvc/?username=beysain&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+*Building practical software that solves real business problems.*
